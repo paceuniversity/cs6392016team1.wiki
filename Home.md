@@ -1,1 +1,16 @@
-Welcome to the cs6392016team1 wiki!
+<h2> Welcome to the cs6392016team1 wiki! </h1>
+
+Fully enjoying an event can be difficult for those of us with thousands of followers on social media. Instead of taking in all that an event has to offer, we are constantly grabbing our phones and sharing the moment with our followers. This app will make that easier by storing everything that the user does during the event, and allowing them to post it to any social media app with the push of a button when they are ready to do so.
+
+<hr>
+
+<h3> Meet the Team </h3>
+
+<p> Name: Thomas Croteau </p>
+<p> GitHub: https://github.com/TomCroteau  </p>
+
+<p> Name: Andrew Manuele </p>
+<p> GitHub: https://github.com/kn0wbl3 </p>
+
+<p> Name: Rony Alvarez </p>
+<p> GitHub: https://github.com/RonyAlvarez </p>
