@@ -21,9 +21,9 @@ This solution is unique as users currently can only post 1 picture or video on a
 
 <h3> What technologies, APIs etc will you be using to develop this solution? Provide links and explanations. </h3>
 
-We will use the Camera, Video, Location, Texting, and Phone technologies of the phone. Our API's will be
+We will use the Camera, Video, Location, Texting, and other phone technologies. Our API's will be:
 
-Facebook:  https://developers.facebook.com/
-Instagram: https://www.instagram.com/developer/
-Snapchat:  
-Twitter:   https://dev.twitter.com/overview/documentation
+- Facebook:  https://developers.facebook.com/
+- Instagram: https://www.instagram.com/developer/
+- Snapchat:  
+- Twitter:   https://dev.twitter.com/overview/documentation
