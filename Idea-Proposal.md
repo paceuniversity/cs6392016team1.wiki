@@ -4,13 +4,13 @@ Fully enjoying an event can be difficult for those of us with thousands of follo
 
 <h3> Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. </h3>
 
-Stephanie has over 50,000 followers on social media and has a very active social life. She goes to all kinds of sporting events, parties and important meetings. She would love an app that allows her to fully enjoy the events without feeling like she left her followers out by not sharing anything on social media.
+Stephanie has over 50,000 followers on social media and has a very active social life. She goes to all kinds of sporting events, parties, and important meetings. She would love an app that allows her to fully enjoy the events without feeling like she left her followers out by not sharing anything on social media.
 
 <h3> What are the major features of the solution? List the features. </h3>
 
 <ul>
   <li> The app will store everything that the user does with their phone from the moment the event starts (pictures, videos, etc.) </li>
-  <li> When the event ends, the app will display everything that has been done to the user and ask them to select what items the want to share with their followers </li>
+  <li> When the event ends, the app will display everything that has been done to the user and ask them to select what items they want to share with their followers </li>
   <li> The app will allow the user to post everything together as a package in a timeline </li>
   <li> Followers will be able to comment and react to the post </li>
 </ul>
@@ -25,5 +25,4 @@ We will use the Camera, Video, Location, Texting, and other phone technologies. 
 
 - Facebook:  https://developers.facebook.com/
 - Instagram: https://www.instagram.com/developer/
-- Snapchat:  
 - Twitter:   https://dev.twitter.com/overview/documentation
