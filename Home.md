@@ -4,13 +4,21 @@ Fully enjoying an event can be difficult for those of us with thousands of follo
 
 <hr>
 
-<h3> Meet the Team </h3>
+<h3>Meet the Team </h3>
 
 <p> Name: Thomas Croteau </p>
-<p> GitHub: https://github.com/TomCroteau  </p>
+<p> GitHub: <a href="https://github.com/TomCroteau"> github.com/TomCroteau </a>  </p>
 
 <p> Name: Andrew Manuele </p>
-<p> GitHub: https://github.com/kn0wbl3 </p>
+<p> GitHub: <a href="https://github.com/kn0wbl3"> github.com/kn0wbl3 </a> </p>
 
 <p> Name: Rony Alvarez </p>
-<p> GitHub: https://github.com/RonyAlvarez </p>
+<p> GitHub: <a href="https://github.com/RonyAlvarez"> github.com/RonyAlvarez </a> </p>
+
+<hr>
+
+<h3>Idea Proposal </h3>
+<a href="https://github.com/paceuniversity/cs6392016team1/wiki/Idea-Proposal"> Idea Proposal </a>
+
+<hr>
+
