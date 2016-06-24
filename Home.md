@@ -1,8 +1,9 @@
-<h2> Welcome to the cs6392016team1 wiki! </h1>
+<h1>Eventage </h1>
 
 Fully enjoying an event can be difficult for those of us with thousands of followers on social media. Instead of taking in all that an event has to offer, we are constantly grabbing our phones and sharing the moment with our followers. This app will make that easier by storing everything that the user does during the event, and allowing them to post it to any social media app with the push of a button when they are ready to do so.
 
 <hr>
+<br>
 
 <h3>Meet the Team </h3>
 
@@ -22,4 +23,9 @@ Fully enjoying an event can be difficult for those of us with thousands of follo
 
 <hr>
 
-<img src="http://i.imgur.com/iA6JNL4.jpg" alt="Image1" />
+<h3>Pen-and-paper Design </h3>
+<a href="https://github.com/paceuniversity/cs6392016team1/wiki/Pen-and-paper-Design" > Design </a>
+
+<hr>
+
+
