@@ -22,3 +22,4 @@ Fully enjoying an event can be difficult for those of us with thousands of follo
 
 <hr>
 
+<img src="http://imgur.com/iA6JNL4" alt="Image1" />
