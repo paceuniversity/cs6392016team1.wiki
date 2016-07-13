@@ -28,4 +28,11 @@ Fully enjoying an event can be difficult for those of us with thousands of follo
 
 <hr>
 
+<h3>APK </h3>
+<a href="https://github.com/paceuniversity/cs6392016team1/wiki/APK" > APK </a>
+
+<hr>
+
+<h3>Presentation </h3>
+<a href="https://github.com/paceuniversity/cs6392016team1/wiki/Presentation" > Presentation </a>
 
